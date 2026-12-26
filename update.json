@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.2.1.zip",
-    "version":  "1.2.1",
-    "releasedAt":  "2026-12-26T22:47:19.4143254+02:00",
-    "notes":  "Small Update v1.2.1: Floods now trigger only when 1,000 unique small pools of water form on the floor (rendered in 1 GPU draw call with InstancedMesh)!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.2.2.zip",
+    "version":  "1.2.2",
+    "releasedAt":  "2026-12-26T22:50:07.6513712+02:00",
+    "notes":  "Small Update v1.2.2: Fixed Cook\u0027s Table plate overlap, fixed mouse cursor staying visible on Esc from Upgrade Station, auto-hiding Tutorial Complete after 5s, and item tutorials only on first purchase!"
 }
