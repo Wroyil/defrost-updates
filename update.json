@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.2.2.zip",
-    "version":  "1.2.2",
-    "releasedAt":  "2026-12-26T22:50:07.6513712+02:00",
-    "notes":  "Small Update v1.2.2: Fixed Cook\u0027s Table plate overlap, fixed mouse cursor staying visible on Esc from Upgrade Station, auto-hiding Tutorial Complete after 5s, and item tutorials only on first purchase!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.3.0.zip",
+    "version":  "1.3.0",
+    "releasedAt":  "2026-12-26T22:54:01.9296401+02:00",
+    "notes":  "BIG UPDATE v1.3.0: Stand-on-Ice climbing physics (carve stairs \u0026 ledges up the 30m cliff!) + 140 new high-altitude Roof Foods near the ceiling!"
 }
