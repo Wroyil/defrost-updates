@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.4.1.zip",
-    "version":  "1.4.1",
-    "releasedAt":  "2026-12-26T23:10:50.4316736+02:00",
-    "notes":  "Small Update v1.4.1: Click or press [E] on the Cook\u0027s Table with empty hands to view all your plated foods, their individual boosts, and your combined culinary boosts!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.4.2.zip",
+    "version":  "1.4.2",
+    "releasedAt":  "2026-12-26T23:12:53.4581997+02:00",
+    "notes":  "Small Update v1.4.2: Nerfed \u0026 rebalanced near-roof food rarity so climbing gives a fair +1 tier bonus matching your depth instead of spawning late-game tiers at the front wall!"
 }
