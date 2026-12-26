@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.4.2.zip",
-    "version":  "1.4.2",
-    "releasedAt":  "2026-12-26T23:12:53.4581997+02:00",
-    "notes":  "Small Update v1.4.2: Nerfed \u0026 rebalanced near-roof food rarity so climbing gives a fair +1 tier bonus matching your depth instead of spawning late-game tiers at the front wall!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.4.3.zip",
+    "version":  "1.4.3",
+    "releasedAt":  "2026-12-26T23:47:25.7469755+02:00",
+    "notes":  "Small Update v1.4.3: Grandiose Cook\u0027s Table awards (golden stars, marble trophy pedestals, red carpet, velvet ropes, champagne tower, torch columns) + NPC Chefs now walk between and change cooking stations!"
 }
