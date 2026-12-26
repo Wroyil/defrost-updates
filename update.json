@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.2.0.zip",
-    "version":  "1.2.0",
-    "releasedAt":  "2026-12-26T22:43:10.0763376+02:00",
-    "notes":  "BIG UPDATE v1.2.0: Cook\u0027s Table expands every 10 foods into a 5-Star Kitchen (20 upgrades) + adds animated NPC Chefs every 25 foods (up to 8 chefs)!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.2.1.zip",
+    "version":  "1.2.1",
+    "releasedAt":  "2026-12-26T22:47:19.4143254+02:00",
+    "notes":  "Small Update v1.2.1: Floods now trigger only when 1,000 unique small pools of water form on the floor (rendered in 1 GPU draw call with InstancedMesh)!"
 }
