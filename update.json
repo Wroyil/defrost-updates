@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.3.1.zip",
-    "version":  "1.3.1",
-    "releasedAt":  "2026-12-26T23:03:53.7923633+02:00",
-    "notes":  "Small Update v1.3.1: Unlocking any upgrade that needs TD, CS, or ST now immediately shows that currency next to Cash and pops up the tutorial explaining how to earn it!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.4.0.zip",
+    "version":  "1.4.0",
+    "releasedAt":  "2026-12-26T23:07:50.1199250+02:00",
+    "notes":  "BIG UPDATE v1.4.0: All 200 foods now grant unique permanent rarity-scaled boosts (12 stats!) + way more foods spawned across the glacier and near the 30m roof!"
 }
