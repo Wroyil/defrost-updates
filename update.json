@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.4.0.zip",
-    "version":  "1.4.0",
-    "releasedAt":  "2026-12-26T23:07:50.1199250+02:00",
-    "notes":  "BIG UPDATE v1.4.0: All 200 foods now grant unique permanent rarity-scaled boosts (12 stats!) + way more foods spawned across the glacier and near the 30m roof!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.4.1.zip",
+    "version":  "1.4.1",
+    "releasedAt":  "2026-12-26T23:10:50.4316736+02:00",
+    "notes":  "Small Update v1.4.1: Click or press [E] on the Cook\u0027s Table with empty hands to view all your plated foods, their individual boosts, and your combined culinary boosts!"
 }
