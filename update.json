@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.1.1.zip",
-    "version":  "1.1.1",
-    "releasedAt":  "2026-12-26T22:37:58.0844759+02:00",
-    "notes":  "Small Update v1.1.1: Added full in-game Changelog \u0026 Bug Fixes feed inside the Live Updates menu!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.2.0.zip",
+    "version":  "1.2.0",
+    "releasedAt":  "2026-12-26T22:43:10.0763376+02:00",
+    "notes":  "BIG UPDATE v1.2.0: Cook\u0027s Table expands every 10 foods into a 5-Star Kitchen (20 upgrades) + adds animated NPC Chefs every 25 foods (up to 8 chefs)!"
 }
