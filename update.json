@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.4.3.zip",
-    "version":  "1.4.3",
-    "releasedAt":  "2026-12-26T23:47:25.7469755+02:00",
-    "notes":  "Small Update v1.4.3: Grandiose Cook\u0027s Table awards (golden stars, marble trophy pedestals, red carpet, velvet ropes, champagne tower, torch columns) + NPC Chefs now walk between and change cooking stations!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.4.4.zip",
+    "version":  "1.4.4",
+    "releasedAt":  "2026-12-26T23:50:08.8593981+02:00",
+    "notes":  "Small Update v1.4.4: 100x+ faster save loading (deferred batch mesh rebuilds keep even huge saves well under 5 seconds!) + sleek live Loading Save progress bar!"
 }
