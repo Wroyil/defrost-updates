@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.6.zip",
-    "version":  "7.1.6",
-    "releasedAt":  "2026-12-27T18:28:04.1060411+02:00",
-    "notes":  "Minor Update v0.7.1.6: Removed the Cryo-Mine Lift, moved the Cryo-Portal teleporter to late-game unlock (Stage 8+ / 2,100m / Boss / Prestige), and scaled Upgrade Tree total value to \u003e= 10^20 on Easy up to \u003e= 10^30 on Impossible!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.7.zip",
+    "version":  "7.1.7",
+    "releasedAt":  "2026-12-27T18:41:19.8419733+02:00",
+    "notes":  "Minor Update v0.7.1.7: Solid Steam Rail Cart hitbox \u0026 ice-wall collision + [R] Enter prompt, Secret \u0027???\u0027 apex upgrade (requires ALL upgrades MAXED, costs 10^20 Easy to 10^30 Impossible, sweeps a 10 m/s top-to-bottom \u0026 side-to-side annihilation laser!), and 3-pillar Save % (upgrades + foods + ice volume removed)!"
 }
