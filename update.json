@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-6.0.0.zip",
-    "version":  "6.0.0",
-    "releasedAt":  "2026-12-27T17:09:09.7939626+02:00",
-    "notes":  "Major Update v0.6.0.0 — The 50-Feature Grand Overhaul! Floating Popups, Screen Shake, Hit-Stop, Dynamic Crosshair, Adaptive Biome \u0026 Boss Music, Footsteps, Headlamp [L], Cave Chests, Gelato Rex Parry \u0026 Waffle Cover Pillars, Unique World Hubs, Fast-Travel Beacons, Machine Inspector/Overclock/Sell, Mop Wave, Flood Sirens, Food Conveyor [K], Chef Dialogue, 12 Achievements, [F1] Codex \u0026 60s Auto-Save!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.0.0.zip",
+    "version":  "7.0.0",
+    "releasedAt":  "2026-12-27T17:42:58.5280517+02:00",
+    "notes":  "Major Visual Overhaul v0.7.0.0 (20-Specialist Art, Texture, Shape \u0026 Animation Rework): Global Studio IBL (RoomEnvironment), Sobel Tangent-Space Normal Maps, Seamless Voronoi Clearcoat Ice, Subdivided Wave Floodwater, Full Souls-Like Gelato Rex Rework, Grounded 60 Machines \u0026 60 Tools with Velocity-Damped Animations, Sculpted Hand/Chefs/Diners/Co-op Avatars \u0026 100% Wall-Anchored 10 Biomes!"
 }
