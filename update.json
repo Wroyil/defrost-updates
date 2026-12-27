@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.10.zip",
-    "version":  "7.1.10",
-    "releasedAt":  "2026-12-27T18:49:51.4515654+02:00",
-    "notes":  "Minor Update v0.7.1.10: Starter knife \u0026 early tools now require clicking LMB per swing with cooldown delay; Hold-LMB Auto-Swing is now unlocked later via the Auto-Swing Servo node in the Carving branch!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.11.zip",
+    "version":  "7.1.11",
+    "releasedAt":  "2026-12-27T18:59:00.1790947+02:00",
+    "notes":  "Minor Update v0.7.1.11: Floods now always begin at 1,000 pools on every difficulty (Tier 1: 1,000+, Tier 2: 1,400+, Tier 3 Deluge: 1,800+)!"
 }
