@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.0.0.zip",
-    "version":  "7.0.0",
-    "releasedAt":  "2026-12-27T17:42:58.5280517+02:00",
-    "notes":  "Major Visual Overhaul v0.7.0.0 (20-Specialist Art, Texture, Shape \u0026 Animation Rework): Global Studio IBL (RoomEnvironment), Sobel Tangent-Space Normal Maps, Seamless Voronoi Clearcoat Ice, Subdivided Wave Floodwater, Full Souls-Like Gelato Rex Rework, Grounded 60 Machines \u0026 60 Tools with Velocity-Damped Animations, Sculpted Hand/Chefs/Diners/Co-op Avatars \u0026 100% Wall-Anchored 10 Biomes!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.0.zip",
+    "version":  "7.1.0",
+    "releasedAt":  "2026-12-27T17:54:37.1085434+02:00",
+    "notes":  "Big Update v0.7.1.0: Exponential heated-ice meltwater (hotter orange ice spawns exponentially more \u0026 bigger puddles up to 2.45m!) + 3-Tier Catastrophic Flood consequences (Ankle -\u003e Waist Surge -\u003e Catastrophic Deluge with -75% Grid, 1.2s shorts, submerged Cook\u0027s Table, swept foods, 5% fines \u0026 Underwater O2 Hypothermia blackout)!"
 }
