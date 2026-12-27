@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-5.0.1.zip",
-    "version":  "5.0.1",
-    "releasedAt":  "2026-12-27T12:27:18.3463735+02:00",
-    "notes":  "Minor Update v0.5.0.1: FPS optimizations (20Hz frost motes, active-stage biome culling, lighter planar reflections), 5 new Graphics Settings (Resolution Scale, Render Distance, Bloom/Reflections/Instancing toggles), and 90% foggier frosted ice!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-5.1.0.zip",
+    "version":  "5.1.0",
+    "releasedAt":  "2026-12-27T12:58:24.2998024+02:00",
+    "notes":  "Big Update v0.5.1.0: Brand-new detailed living 3D models \u0026 active animations for all 60 Machines and 60 Handheld Items + Machine \u0026 Tool Animations (FULL/REDUCED/OFF) graphics setting!"
 }
