@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-5.1.0.zip",
-    "version":  "5.1.0",
-    "releasedAt":  "2026-12-27T12:58:24.2998024+02:00",
-    "notes":  "Big Update v0.5.1.0: Brand-new detailed living 3D models \u0026 active animations for all 60 Machines and 60 Handheld Items + Machine \u0026 Tool Animations (FULL/REDUCED/OFF) graphics setting!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-5.2.0.zip",
+    "version":  "5.2.0",
+    "releasedAt":  "2026-12-27T13:00:38.8354969+02:00",
+    "notes":  "Big Update v0.5.2.0: Distinct per-biome ice colors (with smooth 45m cross-fades \u0026 carved tunnel color preservation!), custom per-biome fog densities, smooth full-screen atmospheric tints \u0026 fading Biome Entry Title Cards!"
 }
