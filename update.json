@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-4.0.1.zip",
-    "version":  "4.0.1",
-    "releasedAt":  "2026-12-27T12:19:58.7989610+02:00",
-    "notes":  "Minor Update v0.4.0.1: All 10,000 Upgrade Tree nodes now cost Cash ($); Stipend Tokens (ST) are exclusively for +10% Power \u0026 Cash boosts and Autonomous Food-Hauler Drones!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-5.0.0.zip",
+    "version":  "5.0.0",
+    "releasedAt":  "2026-12-27T12:24:59.3830071+02:00",
+    "notes":  "Major Update v0.5.0.0 (includes Minor v0.4.0.2 HUD cleanup \u0026 Buy All Cash+ST!): 10 Truly Distinct Living 3D Biomes with unique architecture, animated landmarks, smooth fog/sky/lighting transitions \u0026 active biome perks!"
 }
