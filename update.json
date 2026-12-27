@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-5.0.0.zip",
-    "version":  "5.0.0",
-    "releasedAt":  "2026-12-27T12:24:59.3830071+02:00",
-    "notes":  "Major Update v0.5.0.0 (includes Minor v0.4.0.2 HUD cleanup \u0026 Buy All Cash+ST!): 10 Truly Distinct Living 3D Biomes with unique architecture, animated landmarks, smooth fog/sky/lighting transitions \u0026 active biome perks!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-5.0.1.zip",
+    "version":  "5.0.1",
+    "releasedAt":  "2026-12-27T12:27:18.3463735+02:00",
+    "notes":  "Minor Update v0.5.0.1: FPS optimizations (20Hz frost motes, active-stage biome culling, lighter planar reflections), 5 new Graphics Settings (Resolution Scale, Render Distance, Bloom/Reflections/Instancing toggles), and 90% foggier frosted ice!"
 }
