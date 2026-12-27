@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.2.zip",
-    "version":  "7.1.2",
-    "releasedAt":  "2026-12-27T18:11:04.1892413+02:00",
-    "notes":  "Minor Update v0.7.1.2: Comprehensive Bug Squash — fixed Machine Overclock output, Flood slowdown/Mop/Save restore, Gelato Rex parry/stagger/beam/meteor bugs, full Exit/Save/Boss resets, Attic Elevator landing, Stage 1 Armory/Factory unlock gating, F1 Codex \u0026 Tree Search Escape/hit-test/framing, Co-op reconnect race, Kitchen \u0026 Reflector \u0026 Emitter visual fixes!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.3.zip",
+    "version":  "7.1.3",
+    "releasedAt":  "2026-12-27T18:14:39.1089254+02:00",
+    "notes":  "Minor Update v0.7.1.3: CRIT! and floating world popups now appear as true 3D in-air floating sprites right where you strike instead of flat 2D screen overlays!"
 }
