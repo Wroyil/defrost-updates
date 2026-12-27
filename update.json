@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-5.2.1.zip",
-    "version":  "5.2.1",
-    "releasedAt":  "2026-12-27T13:02:48.9203060+02:00",
-    "notes":  "Minor Update v0.5.2.1: Fixed camera clipping through walls while running! Added sub-stepped running collision (0.15m max step), 9-point eye-level collision ring, tighter 0.05m near-plane \u0026 5-axis camera anti-clip pushback."
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-6.0.0.zip",
+    "version":  "6.0.0",
+    "releasedAt":  "2026-12-27T17:09:09.7939626+02:00",
+    "notes":  "Major Update v0.6.0.0 — The 50-Feature Grand Overhaul! Floating Popups, Screen Shake, Hit-Stop, Dynamic Crosshair, Adaptive Biome \u0026 Boss Music, Footsteps, Headlamp [L], Cave Chests, Gelato Rex Parry \u0026 Waffle Cover Pillars, Unique World Hubs, Fast-Travel Beacons, Machine Inspector/Overclock/Sell, Mop Wave, Flood Sirens, Food Conveyor [K], Chef Dialogue, 12 Achievements, [F1] Codex \u0026 60s Auto-Save!"
 }
