@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-2.0.0.zip",
-    "version":  "2.0.0",
-    "releasedAt":  "2026-12-26T23:57:20.0092610+02:00",
-    "notes":  "MAJOR UPDATE v2.0.0: All 12 Expansion Features — Integer X Y Z Coords, Food Radar [R], Climbing Pitons [F], Chef Orders, Melt Streaks, Hidden Ice Caves, Dynamic Events, Dish Fusion, Permafrost Bosses, Kitchen Themes \u0026 Tool Skins, Cryo-Prestige \u0026 3D Customer Dining Hall!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-2.1.0.zip",
+    "version":  "2.1.0",
+    "releasedAt":  "2026-12-27T11:40:26.4682930+02:00",
+    "notes":  "BIG POLISH UPDATE v2.1.0: 12-Agent Audit Overhaul — Full PBR \u0026 SRGBColorSpace textures, triplanar glacier UVs, hold-LMB carving, coyote time, Upgrade Tree search, 200-food Cook\u0027s Table browser, Co-op v2.0 sync, and 25+ bug \u0026 visual fixes!"
 }
