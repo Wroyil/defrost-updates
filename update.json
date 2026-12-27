@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.8.zip",
-    "version":  "7.1.8",
-    "releasedAt":  "2026-12-27T18:44:13.8728634+02:00",
-    "notes":  "Minor Update v0.7.1.8: Secret \u0027???\u0027 apex upgrade is now always visible at the very top of the Upgrade Tree from the start with description \u0027Get every upgrade to unlock.\u0027!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.9.zip",
+    "version":  "7.1.9",
+    "releasedAt":  "2026-12-27T18:47:43.0455588+02:00",
+    "notes":  "Minor Update v0.7.1.9: Removed the upgrade count from the \u0027???\u0027 panel and added \u0027Get every upgrade to unlock.\u0027 directly onto the \u0027???\u0027 node card on the tree!"
 }
