@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-2.1.0.zip",
-    "version":  "2.1.0",
-    "releasedAt":  "2026-12-27T11:40:26.4682930+02:00",
-    "notes":  "BIG POLISH UPDATE v2.1.0: 12-Agent Audit Overhaul — Full PBR \u0026 SRGBColorSpace textures, triplanar glacier UVs, hold-LMB carving, coyote time, Upgrade Tree search, 200-food Cook\u0027s Table browser, Co-op v2.0 sync, and 25+ bug \u0026 visual fixes!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.2.1.1.zip",
+    "version":  "0.2.1.1",
+    "releasedAt":  "2026-12-27T11:45:55.0331249+02:00",
+    "notes":  "Minor Update v0.2.1.1: Fixed Hairdryer \u0026 Tesla Coil animation (steady thermal blower with gentle recoil instead of turbine-spinning hand!) + new 4-part ULTRA.MAJOR.BIG.SMALL (0.x.x.x) versioning!"
 }
