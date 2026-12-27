@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.5.zip",
-    "version":  "7.1.5",
-    "releasedAt":  "2026-12-27T18:22:10.8734336+02:00",
-    "notes":  "Minor Update v0.7.1.5: Cookie-Clicker style progressive Upgrade Tree reveal — upgrades stay hidden until unlocked, blooming outward from the red Start Root as you buy and level up nodes for instant \u003c0.1ms zero-lag rendering!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.6.zip",
+    "version":  "7.1.6",
+    "releasedAt":  "2026-12-27T18:28:04.1060411+02:00",
+    "notes":  "Minor Update v0.7.1.6: Removed the Cryo-Mine Lift, moved the Cryo-Portal teleporter to late-game unlock (Stage 8+ / 2,100m / Boss / Prestige), and scaled Upgrade Tree total value to \u003e= 10^20 on Easy up to \u003e= 10^30 on Impossible!"
 }
