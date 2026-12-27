@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.0.zip",
-    "version":  "7.1.0",
-    "releasedAt":  "2026-12-27T17:54:37.1085434+02:00",
-    "notes":  "Big Update v0.7.1.0: Exponential heated-ice meltwater (hotter orange ice spawns exponentially more \u0026 bigger puddles up to 2.45m!) + 3-Tier Catastrophic Flood consequences (Ankle -\u003e Waist Surge -\u003e Catastrophic Deluge with -75% Grid, 1.2s shorts, submerged Cook\u0027s Table, swept foods, 5% fines \u0026 Underwater O2 Hypothermia blackout)!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.1.zip",
+    "version":  "7.1.1",
+    "releasedAt":  "2026-12-27T18:01:27.2431396+02:00",
+    "notes":  "Minor Update v0.7.1.1: Organic twin-canopy Upgrade Tree re-layout (bottom red Start Root, low side-twigs, soaring Left \u0026 Right Canopies with curved sub-branches \u0026 Top Crown) + pruned 956 redundant filler nodes (9,044 active)!"
 }
