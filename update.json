@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.4.zip",
-    "version":  "7.1.4",
-    "releasedAt":  "2026-12-27T18:18:47.0880591+02:00",
-    "notes":  "Minor Update v0.7.1.4: Massive Upgrade Tree optimization (60-144 FPS!) — O(1) spatial hash hit-testing, batched Canvas2D edges \u0026 nodes (~12 draw calls instead of 19,000+), zero O(N^2) edge collision loops, rAF pan/zoom coalescing, and paused background 3D WebGL/Bloom while browsing the tree!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.5.zip",
+    "version":  "7.1.5",
+    "releasedAt":  "2026-12-27T18:22:10.8734336+02:00",
+    "notes":  "Minor Update v0.7.1.5: Cookie-Clicker style progressive Upgrade Tree reveal — upgrades stay hidden until unlocked, blooming outward from the red Start Root as you buy and level up nodes for instant \u003c0.1ms zero-lag rendering!"
 }
