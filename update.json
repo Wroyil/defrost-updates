@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.2.0.zip",
-    "version":  "7.2.0",
-    "releasedAt":  "2026-12-27T19:36:01.9113637+02:00",
-    "notes":  "Big Update v0.7.2.0: Q-Dash (10s CD) \u0026 5-node Dash Upgrade Branch after Butter Knife Edge Lv 5 ( on Impossible!), removed Prestiges/Worlds/Portals, Final Ice Cream Boss gated at 100% Completion, remade full player character model, and occluded Multiplayer name tags (not seeable through walls)!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.3.0.zip",
+    "version":  "7.3.0",
+    "releasedAt":  "2026-12-27T19:42:40.8415187+02:00",
+    "notes":  "Big Update v0.7.3.0: Live-synced Multiplayer Character Customizer (Suit, Visor, Skin, 6 Headgears, 5 Backpacks), 16 unique Crew Roles (unique per player in Co-op!), mid-game role switching by sacrificing a random highest-rarity collected food (boost lost \u0026 must be rediscovered for 100%), and removed all Gelato Rex / Souls-Like labels in favor of Final Boss!"
 }
