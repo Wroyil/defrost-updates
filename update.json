@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.11.zip",
-    "version":  "7.1.11",
-    "releasedAt":  "2026-12-27T18:59:00.1790947+02:00",
-    "notes":  "Minor Update v0.7.1.11: Floods now always begin at 1,000 pools on every difficulty (Tier 1: 1,000+, Tier 2: 1,400+, Tier 3 Deluge: 1,800+)!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.12.zip",
+    "version":  "7.1.12",
+    "releasedAt":  "2026-12-27T19:00:55.6294633+02:00",
+    "notes":  "Minor Update v0.7.1.12: Exiting the Steam Rail Cart now places you cleanly to the side of the cart instead of trapped inside its hitbox!"
 }
