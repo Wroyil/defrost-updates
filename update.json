@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.1.zip",
-    "version":  "7.1.1",
-    "releasedAt":  "2026-12-27T18:01:27.2431396+02:00",
-    "notes":  "Minor Update v0.7.1.1: Organic twin-canopy Upgrade Tree re-layout (bottom red Start Root, low side-twigs, soaring Left \u0026 Right Canopies with curved sub-branches \u0026 Top Crown) + pruned 956 redundant filler nodes (9,044 active)!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.2.zip",
+    "version":  "7.1.2",
+    "releasedAt":  "2026-12-27T18:11:04.1892413+02:00",
+    "notes":  "Minor Update v0.7.1.2: Comprehensive Bug Squash — fixed Machine Overclock output, Flood slowdown/Mop/Save restore, Gelato Rex parry/stagger/beam/meteor bugs, full Exit/Save/Boss resets, Attic Elevator landing, Stage 1 Armory/Factory unlock gating, F1 Codex \u0026 Tree Search Escape/hit-test/framing, Co-op reconnect race, Kitchen \u0026 Reflector \u0026 Emitter visual fixes!"
 }
