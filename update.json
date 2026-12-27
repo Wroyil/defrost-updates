@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.0.0.0.zip",
-    "version":  "1.0.0.0",
-    "releasedAt":  "2026-12-27T12:09:05.3961890+02:00",
-    "notes":  "ULTRA UPDATE v1.0.0.0: Gelato Rex (3,000m Souls-Like Ice Cream Boss), Multi-Freezer Universe Cryo-Portal (Polar Ocean Liner, Europa Moon, Infinite Abyss), 10 Biomes, Geode Gems, Food-Hauler Drones, Steam Rail Cart, Attic/Sub-Basement Elevator, Minimap, Photo Mode, Auto-Buy, Hanging Icicles, Dinner Rush \u0026 Raid Contracts!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-4.0.0.zip",
+    "version":  "4.0.0",
+    "releasedAt":  "2026-12-27T12:14:46.6761991+02:00",
+    "notes":  "Major Update v0.4.0.0 (includes v0.3.0.0 Gelato Rex \u0026 Multi-Freezer Universe!): Procedural GPU Instancing, PBR roughness maps, Real-Time Planar Reflections, Emissive HDR Bloom, Escalating Floods \u0026 Puddles, Grand Cook\u0027s Table \u0026 Expressive Chefs!"
 }
