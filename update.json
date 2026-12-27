@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-5.2.0.zip",
-    "version":  "5.2.0",
-    "releasedAt":  "2026-12-27T13:00:38.8354969+02:00",
-    "notes":  "Big Update v0.5.2.0: Distinct per-biome ice colors (with smooth 45m cross-fades \u0026 carved tunnel color preservation!), custom per-biome fog densities, smooth full-screen atmospheric tints \u0026 fading Biome Entry Title Cards!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-5.2.1.zip",
+    "version":  "5.2.1",
+    "releasedAt":  "2026-12-27T13:02:48.9203060+02:00",
+    "notes":  "Minor Update v0.5.2.1: Fixed camera clipping through walls while running! Added sub-stepped running collision (0.15m max step), 9-point eye-level collision ring, tighter 0.05m near-plane \u0026 5-axis camera anti-clip pushback."
 }
