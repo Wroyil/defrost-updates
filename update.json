@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.9.zip",
-    "version":  "7.1.9",
-    "releasedAt":  "2026-12-27T18:47:43.0455588+02:00",
-    "notes":  "Minor Update v0.7.1.9: Removed the upgrade count from the \u0027???\u0027 panel and added \u0027Get every upgrade to unlock.\u0027 directly onto the \u0027???\u0027 node card on the tree!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.10.zip",
+    "version":  "7.1.10",
+    "releasedAt":  "2026-12-27T18:49:51.4515654+02:00",
+    "notes":  "Minor Update v0.7.1.10: Starter knife \u0026 early tools now require clicking LMB per swing with cooldown delay; Hold-LMB Auto-Swing is now unlocked later via the Auto-Swing Servo node in the Carving branch!"
 }
