@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.1.12.zip",
-    "version":  "7.1.12",
-    "releasedAt":  "2026-12-27T19:00:55.6294633+02:00",
-    "notes":  "Minor Update v0.7.1.12: Exiting the Steam Rail Cart now places you cleanly to the side of the cart instead of trapped inside its hitbox!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.2.0.zip",
+    "version":  "7.2.0",
+    "releasedAt":  "2026-12-27T19:36:01.9113637+02:00",
+    "notes":  "Big Update v0.7.2.0: Q-Dash (10s CD) \u0026 5-node Dash Upgrade Branch after Butter Knife Edge Lv 5 ( on Impossible!), removed Prestiges/Worlds/Portals, Final Ice Cream Boss gated at 100% Completion, remade full player character model, and occluded Multiplayer name tags (not seeable through walls)!"
 }
