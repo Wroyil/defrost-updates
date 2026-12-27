@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.2.1.3.zip",
-    "version":  "0.2.1.3",
-    "releasedAt":  "2026-12-27T11:52:38.9076782+02:00",
-    "notes":  "Small Update v0.2.1.3: Big number notation all the way to 10^33 (K, M, B, T, Qa, Qi, Sx, Sp, Oc, No, Dc, e36+) with smart decimal trimming (e.g. 88B instead of 88000M)!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.2.1.4.zip",
+    "version":  "0.2.1.4",
+    "releasedAt":  "2026-12-27T11:59:01.5650145+02:00",
+    "notes":  "Minor Update v0.2.1.4: Renamed Small updates to Minor updates + reworked broken tool, walk-bob, Salvage Claw, Hairdryer/Tesla, Co-op \u0026 Kitchen Chef animations!"
 }
