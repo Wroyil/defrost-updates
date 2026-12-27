@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.2.1.1.zip",
-    "version":  "0.2.1.1",
-    "releasedAt":  "2026-12-27T11:45:55.0331249+02:00",
-    "notes":  "Minor Update v0.2.1.1: Fixed Hairdryer \u0026 Tesla Coil animation (steady thermal blower with gentle recoil instead of turbine-spinning hand!) + new 4-part ULTRA.MAJOR.BIG.SMALL (0.x.x.x) versioning!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.2.1.2.zip",
+    "version":  "0.2.1.2",
+    "releasedAt":  "2026-12-27T11:50:48.2472856+02:00",
+    "notes":  "Small Update v0.2.1.2: Crystal Geodes in Hidden Ice Caves are now harvestable ([E] or [LMB]) for Cash \u0026 ST + streamlined the entire game to ONLY 2 currencies: Cash ($) and Stipend Tokens (ST)!"
 }
