@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.1.0.1.zip",
-    "version":  "1.1.0.1",
-    "releasedAt":  "2026-12-28T13:00:02.2488548+02:00",
-    "notes":  "Minor Update v1.1.0.1: Patched Flood Fishing bugs (moved to dedicated rebindable [Y] keybind so it never clashes with [F] Thermal Burst!) + added 20 new categorized Crew Specialties (36 total!) with full descriptions including Cryo-Flood Angler!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.1.1.1.zip",
+    "version":  "1.1.1.1",
+    "releasedAt":  "2026-12-28T15:29:38.0238291+02:00",
+    "notes":  "Minor Update v1.1.1.1: Removed all emojis across the entire game for a clean native look + added persistent Multiplayer Player Accounts so every player\u0027s position, carried foods, customization, pet \u0026 locked specialty are saved and restored on rejoin (includes all v1.1.1.0 optimizations \u0026 4-tab Settings Suite)!"
 }
