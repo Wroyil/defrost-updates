@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.7.0.zip",
-    "version":  "7.7.0",
-    "releasedAt":  "2026-12-28T12:02:15.2077019+02:00",
-    "notes":  "BIG Update v0.7.7.0: Experimental Cart Flight Module + 5 Flight Mastery upgrades! Consumes Grid Electricity, superheats the Cart \u0026 melts surrounding ice — wildly unstable \u0026 inefficient at first, smooth \u0026 powerful when upgraded!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.8.0.zip",
+    "version":  "7.8.0",
+    "releasedAt":  "2026-12-28T12:11:10.8853917+02:00",
+    "notes":  "BIG Update v0.7.8.0: Added Bio-Thermal Food Generators (your 1st unlocked machine \u0026 SOLE electricity source via sacrificing chosen Frozen Foods!), glowing 3D Power Wires connecting Generators to machines, and 8 Generator Upgrade nodes!"
 }
