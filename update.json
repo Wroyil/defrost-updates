@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.8.2.zip",
-    "version":  "7.8.2",
-    "releasedAt":  "2026-12-28T12:16:09.5325054+02:00",
-    "notes":  "Minor Update v0.7.8.2: Added 3D frayed split-cable + floating warning markers for flood-snapped wires and overhead UNWIRED / WIRE BROKEN / NO POWER badges above unpowered machines!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.8.3.zip",
+    "version":  "7.8.3",
+    "releasedAt":  "2026-12-28T12:18:35.4288798+02:00",
+    "notes":  "Minor Update v0.7.8.3: Every one of the 61 machines is now unlocked strictly via its own dedicated node (starting with Bio-Thermal Food Generator right off Machine Blueprints!) and branches into 9 dedicated per-machine upgrade nodes that directly supercharge that machine!"
 }
