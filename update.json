@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.7.0.0.zip",
-    "version":  "1.7.0.0",
-    "releasedAt":  "2026-12-28T20:33:31.2232915+02:00",
-    "notes":  "Major Update v1.7.0.0: Added the Cryo-Purge Flamethrower (3D model + rapid wide flame jet) with 15 dedicated Upgrade Tree nodes, buffed Dash ([Q]: 6s base CD, +62% burst, micro-hop, base ice carve), and buffed EVERY upgrade in the game by +75%!"
+    "patchUrl":  "patch-1.7.0.1.zip",
+    "version":  "1.7.0.1",
+    "releasedAt":  "2026-12-28T20:36:00.4131942+02:00",
+    "notes":  "Minor Update v1.7.0.1: Giant Minecraft-style DEFROST THE FREEZER Main Menu title, ALL remaining keybinds added to Options -\u003e Keybinds (Zipline, Dodge Roll, Hotbar Slots 1-8), and permanent Electron userGesture=true fix for the ESC Upgrade Station mouse glitch!"
 }
