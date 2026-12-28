@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.8.0.0.zip",
-    "version":  "1.8.0.0",
-    "releasedAt":  "2026-12-28T22:02:29.0144428+02:00",
-    "notes":  "Major Update v1.8.0.0: Deep Machine \u0026 Whole-Game Performance Optimization! Batched single-pass machine glacier carving (up to 15x faster with many machines), O(1) power-grid caching, distance-culled machine animations (\u003e65m), shared GPU badge materials, staggered puddle-clearing, and 15Hz inspect throttling!"
+    "patchUrl":  "patch-1.9.0.0.zip",
+    "version":  "1.9.0.0",
+    "releasedAt":  "2026-12-28T22:10:04.8809710+02:00",
+    "notes":  "MAJOR UPDATE v1.9.0.0: Co-op 3D Ping Beacons ([Middle Click]), Flamethrower RMB Napalm Fireball Alt-Fire, In-Game Co-op Text Chat ([Enter]), 1-Click Pre-Wired Rig Presets in [B] Build Menu, Rare Glacier Weather Events (Blizzard Whiteout, Molten Core Surge, Golden Ice Vein), and Squad \u0026 Session Stats Leaderboard in Cook\u0027s Table."
 }
