@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-9.0.0.zip",
-    "version":  "9.0.0",
-    "releasedAt":  "2026-12-28T12:28:39.9615897+02:00",
-    "notes":  "MAJOR Update v0.9.0.0: 5 Frozen Time-Capsule Chambers, Frostbite Suit Temp, Overhead Cargo Ziplines [Z], Auto-Feeder Hopper (#64), Machine Preset Stamps, VIP Food Critics, 3 Thermal Smoothies, 60s Squad Challenges, 3D Neon Signposts, Boss Rush Mutators \u0026 Speedrun Split Timer!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-9.1.0.zip",
+    "version":  "9.1.0",
+    "releasedAt":  "2026-12-28T12:34:15.3639176+02:00",
+    "notes":  "BIG Update v0.9.1.0: Added a live 3D Dry-Erase Strategy Whiteboard on the Entry Bay back wall that guides you through the tutorial and then dynamically recommends upgrades, generators, wires, foods \u0026 goals!"
 }
