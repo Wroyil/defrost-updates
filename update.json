@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.5.0.2.zip",
-    "version":  "1.5.0.2",
-    "releasedAt":  "2026-12-28T16:28:37.6383385+02:00",
-    "notes":  "Minor Update v1.5.0.2: Fishing Rod [6] now only appears during active Floods, and Playing Card [7] \u0026 Tarot Card [8] hotbar slots only appear once discovered for the first time!"
+    "patchUrl":  "patch-1.5.0.3.zip",
+    "version":  "1.5.0.3",
+    "releasedAt":  "2026-12-28T16:31:14.4209670+02:00",
+    "notes":  "Minor Update v1.5.0.3: Fixed the ~3-second mouse glitch when pressing ESC on the Upgrade Station, and gated Cook\u0027s Table Specialty Switching behind reaching at least Biome 2 (300m depth)!"
 }
