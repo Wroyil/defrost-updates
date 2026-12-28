@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.6.0.0.zip",
-    "version":  "1.6.0.0",
-    "releasedAt":  "2026-12-28T16:45:19.4480843+02:00",
-    "notes":  "Major Update v1.6.0.0: Online Cross-House Room Code Multiplayer! Hosting automatically creates a 6-character Room Code (e.g. K7M9P2) so friends in different houses can join directly over the internet with zero VPN, IPs, or port-forwarding!"
+    "patchUrl":  "patch-1.6.0.1.zip",
+    "version":  "1.6.0.1",
+    "releasedAt":  "2026-12-28T17:05:19.8614337+02:00",
+    "notes":  "Minor Update v1.6.0.1: Fixed the Entry Bay invisible wall (hidden Cart hitbox), synced Skill Tokens (ST) across all Multiplayer players, and synced Puddles \u0026 Floods in real time!"
 }
