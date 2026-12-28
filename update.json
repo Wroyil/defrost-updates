@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.3.6.zip",
-    "version":  "7.3.6",
-    "releasedAt":  "2026-12-28T10:45:15.8789938+02:00",
-    "notes":  "Minor Update v0.7.3.6: Rebound Food Radar (Food Scan) from [T] to [N] so [T] is purely for the Multiplayer Emote Wheel, and reduced Mop cash earnings (~65% lower)!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.3.7.zip",
+    "version":  "7.3.7",
+    "releasedAt":  "2026-12-28T10:50:47.8885805+02:00",
+    "notes":  "Minor Update v0.7.3.7: Every single ability \u0026 button in the game (26 total!) is now rebindable in Options -\u003e Keybinds!"
 }
