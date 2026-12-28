@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.6.0.7.zip",
-    "version":  "1.6.0.7",
-    "releasedAt":  "2026-12-28T17:31:49.8044790+02:00",
-    "notes":  "Minor Update v1.6.0.7: Synced Overhead Cargo Ziplines and ALL placed machines (including Generator fuel, wattage, and broken state) across Multiplayer!"
+    "patchUrl":  "patch-1.6.0.8.zip",
+    "version":  "1.6.0.8",
+    "releasedAt":  "2026-12-28T17:36:39.7304180+02:00",
+    "notes":  "Minor Update v1.6.0.8: Added Send Pet Home / Call Pet Back button in both the Pause Menu ([Esc]) and Cook\u0027s Table (Character \u0026 Themes)!"
 }
