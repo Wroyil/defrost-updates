@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.6.0.3.zip",
-    "version":  "1.6.0.3",
-    "releasedAt":  "2026-12-28T17:14:14.1345043+02:00",
-    "notes":  "Minor Update v1.6.0.3: Fixed Guest Skill Token (ST) spending not syncing to Host!"
+    "patchUrl":  "patch-1.6.0.4.zip",
+    "version":  "1.6.0.4",
+    "releasedAt":  "2026-12-28T17:20:19.8840887+02:00",
+    "notes":  "Minor Update v1.6.0.4: Pressing [N] (Food Scan) now also highlights your Co-op friends through the ice!"
 }
