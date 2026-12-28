@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.8.0.zip",
-    "version":  "7.8.0",
-    "releasedAt":  "2026-12-28T12:11:10.8853917+02:00",
-    "notes":  "BIG Update v0.7.8.0: Added Bio-Thermal Food Generators (your 1st unlocked machine \u0026 SOLE electricity source via sacrificing chosen Frozen Foods!), glowing 3D Power Wires connecting Generators to machines, and 8 Generator Upgrade nodes!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.8.1.zip",
+    "version":  "7.8.1",
+    "releasedAt":  "2026-12-28T12:14:03.2743927+02:00",
+    "notes":  "Minor Update v0.7.8.1: Added 5 Power Wire upgrades! Weak starter wires now lose 40% energy as heat, snap during Floods until repaired, and ramp power up slowly until upgraded!"
 }
