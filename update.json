@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.7.0.5.zip",
-    "version":  "1.7.0.5",
-    "releasedAt":  "2026-12-28T20:55:53.0689777+02:00",
-    "notes":  "Minor Update v1.7.0.5: Upgraded Cryo-Purge Flamethrower with roaring 3-layer 3D shooting flames + flying fireballs + dynamic firelight, automatic Hold-LMB firing, and MASSIVE thermal heat!"
+    "patchUrl":  "patch-1.7.0.6.zip",
+    "version":  "1.7.0.6",
+    "releasedAt":  "2026-12-28T21:08:13.3261710+02:00",
+    "notes":  "Minor Update v1.7.0.6: Fixed all overlapping Upgrade Tree nodes (clean West Fishing Wing + automatic zero-overlap de-collision pass) and added 9 Stage-Boundary Outpost Upgrade Workbenches (300m..2700m) so you can upgrade directly from deep zones!"
 }
