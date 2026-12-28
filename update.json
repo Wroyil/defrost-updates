@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.6.0.6.zip",
-    "version":  "1.6.0.6",
-    "releasedAt":  "2026-12-28T17:26:27.3322365+02:00",
-    "notes":  "Minor Update v1.6.0.6: Synced Autonomous Food-Hauler Drones (count, deployments, 3D positions, and Drone ice carving) across all Multiplayer players!"
+    "patchUrl":  "patch-1.6.0.7.zip",
+    "version":  "1.6.0.7",
+    "releasedAt":  "2026-12-28T17:31:49.8044790+02:00",
+    "notes":  "Minor Update v1.6.0.7: Synced Overhead Cargo Ziplines and ALL placed machines (including Generator fuel, wattage, and broken state) across Multiplayer!"
 }
