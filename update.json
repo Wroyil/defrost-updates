@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.3.4.zip",
-    "version":  "7.3.4",
-    "releasedAt":  "2026-12-28T10:37:19.2975489+02:00",
-    "notes":  "Minor Update v0.7.3.4: 12 Quality-of-Life upgrades! Quick Recall [H], Auto-Pickup Freed Foods toggle, Carry-Full chime \u0026 amber cue, 12m Area-Repair + Repair All button, Build-Mode floor range preview ring, [E] Petting + Multiplayer Pet Sync, Tree [Space] Jump \u0026 Hold-to-Buy, 3-pillar Completion % breakdown, Teammate Distance Compass, and Master/SFX/Music Volume sliders!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.3.5.zip",
+    "version":  "7.3.5",
+    "releasedAt":  "2026-12-28T10:41:20.5321570+02:00",
+    "notes":  "Minor Update v0.7.3.5: Multiplayer 15-Emote Radial Wheel on [T] (live-synced 3D animations + overhead emote bubbles!) and Third-Person Camera toggle on [F5] (1st Person -\u003e 3rd Person Back -\u003e 3rd Person Front with wall anti-clip)!"
 }
