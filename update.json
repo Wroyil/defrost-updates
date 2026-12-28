@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-10.0.0.zip",
-    "version":  "10.0.0",
-    "releasedAt":  "2026-12-28T12:45:37.0493973+02:00",
-    "notes":  "MAJOR Update v0.10.0.0: Conquer the Freezer! Boss Victory Screen, Pneumatic Food Chutes (#65), Autonomous Repair Drones (#66), Cryo-Lightning Storms \u0026 Rods (#67), Swappable Cart Front Attachments ([H]), Store PA Shift Events, Polaroid Corkboard, Trophy Wall, Jukebox \u0026 Endless Abyss (3,000m+)!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.0.0.0.zip",
+    "version":  "1.0.0.0",
+    "releasedAt":  "2026-12-28T12:47:08.8894127+02:00",
+    "notes":  "ULTRA Update v1.0.0.0: Conquer the Freezer! Boss Victory Screen, Pneumatic Food Chutes (#65), Autonomous Repair Drones (#66), Cryo-Lightning Storms \u0026 Rods (#67), Swappable Cart Front Attachments ([H]), Store PA Shift Events, Polaroid Corkboard, Trophy Wall, Jukebox \u0026 Endless Abyss (3,000m+)!"
 }
