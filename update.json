@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.3.0.0.zip",
-    "version":  "1.3.0.0",
-    "releasedAt":  "2026-12-28T15:50:45.5626817+02:00",
-    "notes":  "MAJOR Update v1.3.0.0: Frozen 54-Card Booster Packs now spawn in the glacier ice (max 5 packs per biome)! Carry 1 card at a time in Hotbar Slot [7] and press [7] anytime to trigger its unique suit-and-rank power!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.3.1.0.zip",
+    "version":  "1.3.1.0",
+    "releasedAt":  "2026-12-28T15:56:16.6517450+02:00",
+    "notes":  "BIG Update v1.3.1.0: Up to 6 Card Packs now spawn per biome (4 Playing Cards + 2 purple-and-gold Tarot Packs)! Carry 1 Playing Card in Slot [7] and 1 Tarot Card in Slot [8] simultaneously and press [7] or [8] to activate!"
 }
