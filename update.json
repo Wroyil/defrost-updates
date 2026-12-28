@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.7.0.1.zip",
-    "version":  "1.7.0.1",
-    "releasedAt":  "2026-12-28T20:36:00.4131942+02:00",
-    "notes":  "Minor Update v1.7.0.1: Giant Minecraft-style DEFROST THE FREEZER Main Menu title, ALL remaining keybinds added to Options -\u003e Keybinds (Zipline, Dodge Roll, Hotbar Slots 1-8), and permanent Electron userGesture=true fix for the ESC Upgrade Station mouse glitch!"
+    "patchUrl":  "patch-1.7.0.2.zip",
+    "version":  "1.7.0.2",
+    "releasedAt":  "2026-12-28T20:43:09.3976486+02:00",
+    "notes":  "Minor Update v1.7.0.2: Reaching a Frost Treasure Chest or Time-Capsule Chest now shows \u0027Press [\u003cInteract Bind\u003e] to Open\u0027!"
 }
