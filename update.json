@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.4.5.zip",
-    "version":  "7.4.5",
-    "releasedAt":  "2026-12-28T11:29:49.5329722+02:00",
-    "notes":  "Minor Update v0.7.4.5: Expanded the South Dash branch to 15 unique upgrade nodes (up to 3 Dash charges, Aero-Vault, Food Vacuum, Thermal Afterburner, Seismic Shockwave \u0026 Quantum Cryo-Warp!) + fixed 3 Multiplayer sync issues!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.5.0.zip",
+    "version":  "7.5.0",
+    "releasedAt":  "2026-12-28T11:39:08.3295176+02:00",
+    "notes":  "BIG Update v0.7.5.0: Height-zoned \u0026 biome-restricted foods, 60-Machine [B] Blueprint Picker with descriptions, and reworked Gone-Fishing-style Dodge + Hot Iron Spear Final Boss (100% Multiplayer synced \u0026 beatable!)."
 }
