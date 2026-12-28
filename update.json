@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.2.0.0.zip",
-    "version":  "1.2.0.0",
-    "releasedAt":  "2026-12-28T15:35:56.9286017+02:00",
-    "notes":  "MAJOR Update v1.2.0.0: Nerfed early-game fish economy, Cryo-Fishing Rod hotbar Slot [6] with procedural cork/carbon textures + flexing animation + 3D flopping Fish-on-the-Hook (LMB to store or drop), Steam Crane Cart unlock node after Dash ( Impossible), wall-safe 1,000-puddle Floods, Biome 2 event gating, and expanded Settings!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.2.0.1.zip",
+    "version":  "1.2.0.1",
+    "releasedAt":  "2026-12-28T15:39:55.4316362+02:00",
+    "notes":  "Minor Update v1.2.0.1: Added a secret mystery roof tile hidden randomly on the ceiling inside the glacier ice!"
 }
