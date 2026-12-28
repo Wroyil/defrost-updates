@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.5.1.zip",
-    "version":  "7.5.1",
-    "releasedAt":  "2026-12-28T11:45:47.2372883+02:00",
-    "notes":  "Minor Update v0.7.5.1: 20 unique Final Boss attacks, 5-second [E] Co-op revives + full squad retry outside arena, and 10-second deep-flood drowning (drain to revive, full wipe teleports to Start \u0026 resets all carved ice!)."
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.5.2.zip",
+    "version":  "7.5.2",
+    "releasedAt":  "2026-12-28T11:48:02.5523508+02:00",
+    "notes":  "Minor Update v0.7.5.2: Disabled all Upgrade Bench abilities during the Final Boss fight besides Dash [Q] (pure Dodge + Dash + Hot Iron Spear combat!)."
 }
