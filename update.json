@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-8.0.0.zip",
-    "version":  "8.0.0",
-    "releasedAt":  "2026-12-28T12:24:40.8330363+02:00",
-    "notes":  "MAJOR Update v0.8.0.0: Battery Capacitor Banks, Power Relay Pylons, Physical Wire-Running, Generator Overclock Surge, Cart Machine Towing \u0026 Volumetric Floodlights \u0026 Steam Horn \u0026 Paint Customizer, 4 Biome Guardians, Ice Cave-Ins, Deep-Freeze Cycles, Food Radar 3D Rings, Compendium Stats Board \u0026 Quick-Chat Pings!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-9.0.0.zip",
+    "version":  "9.0.0",
+    "releasedAt":  "2026-12-28T12:28:39.9615897+02:00",
+    "notes":  "MAJOR Update v0.9.0.0: 5 Frozen Time-Capsule Chambers, Frostbite Suit Temp, Overhead Cargo Ziplines [Z], Auto-Feeder Hopper (#64), Machine Preset Stamps, VIP Food Critics, 3 Thermal Smoothies, 60s Squad Challenges, 3D Neon Signposts, Boss Rush Mutators \u0026 Speedrun Split Timer!"
 }
