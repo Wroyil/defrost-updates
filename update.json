@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.6.0.9.zip",
-    "version":  "1.6.0.9",
-    "releasedAt":  "2026-12-28T18:10:07.5178204+02:00",
-    "notes":  "Minor Update v1.6.0.9: Added UNSTUCK CAR (Teleport to Start) button in the Pause Menu ([Esc])!"
+    "patchUrl":  "patch-1.6.0.10.zip",
+    "version":  "1.6.0.10",
+    "releasedAt":  "2026-12-28T18:17:43.5576025+02:00",
+    "notes":  "Minor Update v1.6.0.10: Fixed Online Room Code join timeouts on large carved worlds via 32KB WebRTC chunking, batched carve streaming, and automatic host signaling reconnect!"
 }
