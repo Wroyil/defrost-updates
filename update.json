@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.2.0.1.zip",
-    "version":  "1.2.0.1",
-    "releasedAt":  "2026-12-28T15:39:55.4316362+02:00",
-    "notes":  "Minor Update v1.2.0.1: Added a secret mystery roof tile hidden randomly on the ceiling inside the glacier ice!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.2.0.2.zip",
+    "version":  "1.2.0.2",
+    "releasedAt":  "2026-12-28T15:43:55.3973165+02:00",
+    "notes":  "Minor Update v1.2.0.2: Fixed camera clipping and jitter in tight elevated ice spaces with smooth auto-ducking clearance, and removed fish count and rarest catch-rate spoilers everywhere."
 }
