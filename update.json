@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.7.1.0.zip",
-    "version":  "1.7.1.0",
-    "releasedAt":  "2026-12-28T21:56:23.2058984+02:00",
-    "notes":  "Big Update v1.7.1.0: True Unlimited Hard-Drive Save Files (%APPDATA% atomic saves + packed 250k-op carve arrays — eliminates the 5MB localStorage quota that cut off mined ice!) and fixed [L] machine selling (8.5m aim detection, wire cleanup, full Multiplayer sync)!"
+    "patchUrl":  "patch-1.7.1.1.zip",
+    "version":  "1.7.1.1",
+    "releasedAt":  "2026-12-28T21:59:19.1190995+02:00",
+    "notes":  "Minor Update v1.7.1.1: Expanded hard-drive save file limit to 1 GB per slot (25,000,000 carved zones) with live save confirmation!"
 }
