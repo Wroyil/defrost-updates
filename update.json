@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.4.0.0.zip",
-    "version":  "1.4.0.0",
-    "releasedAt":  "2026-12-28T16:09:43.5271314+02:00",
-    "notes":  "MAJOR Update v1.4.0.0: Engine Architecture Overhaul — Frustum Culling, Glacier Occlusion Culling, Draw Call Batching, 256-Slot Instanced Object Pooling, Int16/Int8 Mesh Quantization, 1024x1024 Trim Sheet Atlas, Production Tree Shaking, Procedural Audio Synthesis \u0026 Seeded Procedural Glacier Arches!"
+    "patchUrl":  "patch-1.5.0.0.zip",
+    "version":  "1.5.0.0",
+    "releasedAt":  "2026-12-28T16:19:01.6310288+02:00",
+    "notes":  "Major Update v1.5.0.0: Card \u0026 Tarot Collector\u0027s Binder + Multiplayer Card Sync, Drone Overhaul (Ice-Carving Food Drones + Auto-Refuel Repair Drones), 5 Fishing Rod Mastery Upgrades + Bait Crafting, Interactive Biome Hazards (Steam Geysers, Mirror-Ice Slides, Avalanche Crystal Drops), and Co-op Boss Victory Polaroid!"
 }
