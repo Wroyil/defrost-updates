@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.6.0.4.zip",
-    "version":  "1.6.0.4",
-    "releasedAt":  "2026-12-28T17:20:19.8840887+02:00",
-    "notes":  "Minor Update v1.6.0.4: Pressing [N] (Food Scan) now also highlights your Co-op friends through the ice!"
+    "patchUrl":  "patch-1.6.0.5.zip",
+    "version":  "1.6.0.5",
+    "releasedAt":  "2026-12-28T17:23:36.7883222+02:00",
+    "notes":  "Minor Update v1.6.0.5: You can now switch to Slot [7] (Playing Card) and Slot [8] (Tarot Card) in your hotbar/scroll wheel to hold and inspect cards in 3D, then press [LMB] (or [7]/[8] again) to activate!"
 }
