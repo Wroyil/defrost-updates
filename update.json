@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.3.2.zip",
-    "version":  "7.3.2",
-    "releasedAt":  "2026-12-28T10:29:14.8005152+02:00",
-    "notes":  "Minor Update v0.7.3.2: Massive Puddle \u0026 FPS optimization! Lightweight Lambert puddles, 260 nearby rendered instance cap within 42m, hidden under active Flood water, 10Hz GPU matrix sync, O(1) swap-pop removals, and 4Hz squared-distance Mop-Bot/Drone puddle scans!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.3.3.zip",
+    "version":  "7.3.3",
+    "releasedAt":  "2026-12-28T10:32:42.0403723+02:00",
+    "notes":  "Minor Update v0.7.3.3: 1:1 Multiplayer Food Matching across all players (synced buried/grabbed/plated/sacrificed foods!), fixed Conveyor/Drone/Void-Gem food_grab key bug, clean Co-op join world reset, and instant batched Co-op carve replay!"
 }
