@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.7.0.3.zip",
-    "version":  "1.7.0.3",
-    "releasedAt":  "2026-12-28T20:46:32.6609183+02:00",
-    "notes":  "Minor Update v1.7.0.3: Added discovery-unlocked Categories to the Upgrade Station (Dash, Flamethrower, Cart, Fishing, Generators \u0026 Wires, Machines, etc.) that only appear once you reach them and filter/focus straight onto each category!"
+    "patchUrl":  "patch-1.7.0.4.zip",
+    "version":  "1.7.0.4",
+    "releasedAt":  "2026-12-28T20:48:49.3224982+02:00",
+    "notes":  "Minor Update v1.7.0.4: Updated the Main Menu DEFROST THE FREEZER title gradient to fade from dark blue to frosty white!"
 }
