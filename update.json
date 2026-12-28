@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.7.0.8.zip",
-    "version":  "1.7.0.8",
-    "releasedAt":  "2026-12-28T21:45:09.1721337+02:00",
-    "notes":  "Minor Update v1.7.0.8: Look at any placed machine and press [L] to sell it directly for a 75% refund!"
+    "patchUrl":  "patch-1.7.1.0.zip",
+    "version":  "1.7.1.0",
+    "releasedAt":  "2026-12-28T21:56:23.2058984+02:00",
+    "notes":  "Big Update v1.7.1.0: True Unlimited Hard-Drive Save Files (%APPDATA% atomic saves + packed 250k-op carve arrays — eliminates the 5MB localStorage quota that cut off mined ice!) and fixed [L] machine selling (8.5m aim detection, wire cleanup, full Multiplayer sync)!"
 }
