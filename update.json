@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.6.0.2.zip",
-    "version":  "1.6.0.2",
-    "releasedAt":  "2026-12-28T17:12:26.5309031+02:00",
-    "notes":  "Minor Update v1.6.0.2: Added Pause Menu UNSTUCK (Teleport to Start) button, fixed Host Display Name when hosting a save or inviting mid-game, and added safe ice-density spawn check so joining friends never spawns you inside solid ice!"
+    "patchUrl":  "patch-1.6.0.3.zip",
+    "version":  "1.6.0.3",
+    "releasedAt":  "2026-12-28T17:14:14.1345043+02:00",
+    "notes":  "Minor Update v1.6.0.3: Fixed Guest Skill Token (ST) spending not syncing to Host!"
 }
