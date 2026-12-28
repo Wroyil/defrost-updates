@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.5.0.1.zip",
-    "version":  "1.5.0.1",
-    "releasedAt":  "2026-12-28T16:22:38.5333044+02:00",
-    "notes":  "Minor Update v1.5.0.1: Updated Completion % everywhere (Save Files, HUD, Cook\u0027s Table, Whiteboard, and 100% Final Boss unlock) to the exact 5-pillar average including Playing Cards (54) and Tarot Cards (78)!"
+    "patchUrl":  "patch-1.5.0.2.zip",
+    "version":  "1.5.0.2",
+    "releasedAt":  "2026-12-28T16:28:37.6383385+02:00",
+    "notes":  "Minor Update v1.5.0.2: Fishing Rod [6] now only appears during active Floods, and Playing Card [7] \u0026 Tarot Card [8] hotbar slots only appear once discovered for the first time!"
 }
