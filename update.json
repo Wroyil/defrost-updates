@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-9.1.0.zip",
-    "version":  "9.1.0",
-    "releasedAt":  "2026-12-28T12:34:15.3639176+02:00",
-    "notes":  "BIG Update v0.9.1.0: Added a live 3D Dry-Erase Strategy Whiteboard on the Entry Bay back wall that guides you through the tutorial and then dynamically recommends upgrades, generators, wires, foods \u0026 goals!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-9.1.1.zip",
+    "version":  "9.1.1",
+    "releasedAt":  "2026-12-28T12:36:40.2567965+02:00",
+    "notes":  "Minor Update v0.9.1.1: Fixed the Steam Crane Cart volumetric floodlight beams being flipped backwards and too opaque — now they project softly forward from each headlamp with a smooth fade!"
 }
