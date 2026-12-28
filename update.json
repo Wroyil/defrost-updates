@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.3.0.zip",
-    "version":  "7.3.0",
-    "releasedAt":  "2026-12-27T19:42:40.8415187+02:00",
-    "notes":  "Big Update v0.7.3.0: Live-synced Multiplayer Character Customizer (Suit, Visor, Skin, 6 Headgears, 5 Backpacks), 16 unique Crew Roles (unique per player in Co-op!), mid-game role switching by sacrificing a random highest-rarity collected food (boost lost \u0026 must be rediscovered for 100%), and removed all Gelato Rex / Souls-Like labels in favor of Final Boss!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.3.1.zip",
+    "version":  "7.3.1",
+    "releasedAt":  "2026-12-28T10:26:12.6693959+02:00",
+    "notes":  "Minor Update v0.7.3.1: Decorative Companion Pets! Choose your species (Cat, Dog, Bunny, Chicken, Horse, or Random) \u0026 custom name on new save (or adopt/rename in Cook\u0027s Table), rolls a random breed/color with a RARE chance for 6 bespoke Meme Pets (Doge, Nyan Cat, Maxwell, Cool Goose, Yuzu Capybara, Juan) — spawns automatically when you reach the 1st Beacon (300m) and follows you everywhere!"
 }
