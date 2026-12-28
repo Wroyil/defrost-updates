@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.3.7.zip",
-    "version":  "7.3.7",
-    "releasedAt":  "2026-12-28T10:50:47.8885805+02:00",
-    "notes":  "Minor Update v0.7.3.7: Every single ability \u0026 button in the game (26 total!) is now rebindable in Options -\u003e Keybinds!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.4.0.zip",
+    "version":  "7.4.0",
+    "releasedAt":  "2026-12-28T10:59:15.8885655+02:00",
+    "notes":  "BIG Update v0.7.4.0: Rebuilt Steam Crane Cart with PBR textures, full steering \u0026 handbrake, 4 multiplayer seats, articulated mini-crane thermal claw, real 3D gravity/falling \u0026 ice-ramming physics, and push-to-flip-upright!"
 }
