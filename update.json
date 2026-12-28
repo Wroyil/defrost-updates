@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.4.3.zip",
-    "version":  "7.4.3",
-    "releasedAt":  "2026-12-28T11:12:53.1892103+02:00",
-    "notes":  "Minor Update v0.7.4.3: Dimmed exposure, bloom, environment reflections, floor mirror brightness, and ice clearcoat sheen for a softer, less shiny look!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-7.4.4.zip",
+    "version":  "7.4.4",
+    "releasedAt":  "2026-12-28T11:14:31.2831283+02:00",
+    "notes":  "Minor Update v0.7.4.4: Hid your local character body in First-Person so looking down stays completely clean (still visible in [F5] Third-Person \u0026 Photo Mode!)."
 }
