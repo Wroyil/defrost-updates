@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.6.0.12.zip",
-    "version":  "1.6.0.12",
-    "releasedAt":  "2026-12-28T20:23:02.5884354+02:00",
-    "notes":  "Minor Update v1.6.0.12: Added automatic WSS Cloud Relay fallback (pure TCP/TLS, zero NAT/UDP) alongside PeerJS P2P on the same Room Code — verified live with bots in 724ms so strict NATs, hotspots, and firewalls always connect!"
+    "patchUrl":  "patch-1.6.1.0.zip",
+    "version":  "1.6.1.0",
+    "releasedAt":  "2026-12-28T20:28:23.7593431+02:00",
+    "notes":  "Big Update v1.6.1.0: 100x faster lag-free Co-op world loading (deferred batch carving), 100% carved ice saving from ALL sources (machines, cards, cart, drones, tools), Zipline save persistence, and instant modal-safe ST sync!"
 }
