@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.6.0.8.zip",
-    "version":  "1.6.0.8",
-    "releasedAt":  "2026-12-28T17:36:39.7304180+02:00",
-    "notes":  "Minor Update v1.6.0.8: Added Send Pet Home / Call Pet Back button in both the Pause Menu ([Esc]) and Cook\u0027s Table (Character \u0026 Themes)!"
+    "patchUrl":  "patch-1.6.0.9.zip",
+    "version":  "1.6.0.9",
+    "releasedAt":  "2026-12-28T18:10:07.5178204+02:00",
+    "notes":  "Minor Update v1.6.0.9: Added UNSTUCK CAR (Teleport to Start) button in the Pause Menu ([Esc])!"
 }
