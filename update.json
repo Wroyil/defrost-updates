@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.7.0.2.zip",
-    "version":  "1.7.0.2",
-    "releasedAt":  "2026-12-28T20:43:09.3976486+02:00",
-    "notes":  "Minor Update v1.7.0.2: Reaching a Frost Treasure Chest or Time-Capsule Chest now shows \u0027Press [\u003cInteract Bind\u003e] to Open\u0027!"
+    "patchUrl":  "patch-1.7.0.3.zip",
+    "version":  "1.7.0.3",
+    "releasedAt":  "2026-12-28T20:46:32.6609183+02:00",
+    "notes":  "Minor Update v1.7.0.3: Added discovery-unlocked Categories to the Upgrade Station (Dash, Flamethrower, Cart, Fishing, Generators \u0026 Wires, Machines, etc.) that only appear once you reach them and filter/focus straight onto each category!"
 }
