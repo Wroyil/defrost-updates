@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.5.0.3.zip",
-    "version":  "1.5.0.3",
-    "releasedAt":  "2026-12-28T16:31:14.4209670+02:00",
-    "notes":  "Minor Update v1.5.0.3: Fixed the ~3-second mouse glitch when pressing ESC on the Upgrade Station, and gated Cook\u0027s Table Specialty Switching behind reaching at least Biome 2 (300m depth)!"
+    "patchUrl":  "patch-1.6.0.0.zip",
+    "version":  "1.6.0.0",
+    "releasedAt":  "2026-12-28T16:45:19.4480843+02:00",
+    "notes":  "Major Update v1.6.0.0: Online Cross-House Room Code Multiplayer! Hosting automatically creates a 6-character Room Code (e.g. K7M9P2) so friends in different houses can join directly over the internet with zero VPN, IPs, or port-forwarding!"
 }
