@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.7.0.4.zip",
-    "version":  "1.7.0.4",
-    "releasedAt":  "2026-12-28T20:48:49.3224982+02:00",
-    "notes":  "Minor Update v1.7.0.4: Updated the Main Menu DEFROST THE FREEZER title gradient to fade from dark blue to frosty white!"
+    "patchUrl":  "patch-1.7.0.5.zip",
+    "version":  "1.7.0.5",
+    "releasedAt":  "2026-12-28T20:55:53.0689777+02:00",
+    "notes":  "Minor Update v1.7.0.5: Upgraded Cryo-Purge Flamethrower with roaring 3-layer 3D shooting flames + flying fireballs + dynamic firelight, automatic Hold-LMB firing, and MASSIVE thermal heat!"
 }
