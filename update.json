@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.9.0.0.zip",
-    "version":  "1.9.0.0",
-    "releasedAt":  "2026-12-28T22:10:04.8809710+02:00",
-    "notes":  "MAJOR UPDATE v1.9.0.0: Co-op 3D Ping Beacons ([Middle Click]), Flamethrower RMB Napalm Fireball Alt-Fire, In-Game Co-op Text Chat ([Enter]), 1-Click Pre-Wired Rig Presets in [B] Build Menu, Rare Glacier Weather Events (Blizzard Whiteout, Molten Core Surge, Golden Ice Vein), and Squad \u0026 Session Stats Leaderboard in Cook\u0027s Table."
+    "patchUrl":  "patch-1.10.0.0.zip",
+    "version":  "1.10.0.0",
+    "releasedAt":  "2026-12-28T22:15:07.2007775+02:00",
+    "notes":  "MAJOR UPDATE v1.10.0.0: Added Cryo-Shredder Minigun (6-barrel spinning rotary gatling + molten tracers + 15 dedicated upgrade nodes) and Thermobaric Rocket Launcher (flying magma rockets + shockwave craters + cluster bomblets + 15 dedicated upgrade nodes), plus dedicated Upgrade Station categories."
 }
