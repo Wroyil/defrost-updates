@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.13.0.0.zip",
-    "version":  "1.13.0.0",
-    "releasedAt":  "2026-12-29T20:24:13.1812402+02:00",
-    "notes":  "MAJOR UPDATE v1.13.0.0: Extended 10-step tutorial explaining Bio-Thermal Generators, Power Wires, Machine Network Resonance, [U] Untangle puzzles, and Buried Cryo-Needles; slashed starter machine costs by ~65-75% (Generator , Space Heater , Relay Pylon ); and completely removed Floods and Fishing."
+    "patchUrl":  "patch-1.14.0.0.zip",
+    "version":  "1.14.0.0",
+    "releasedAt":  "2026-12-29T20:29:22.3727770+02:00",
+    "notes":  "MAJOR UPDATE v1.14.0.0: Streamlined arsenal to ONLY the 7 core items ([1] Knife/Hairdryer, [2] Mop, [7] Playing Card, [8] Tarot Card, [9] Flamethrower, [0] Minigun, [-] Rocket Launcher) and expanded the Thermobaric Rocket Launcher with 10 new Apex upgrade nodes (25 total up to OMEGA SUNBREAKER LAUNCHER), making it the strongest weapon in the game!"
 }
