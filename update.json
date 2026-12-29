@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.19.1.0.zip",
-    "version":  "1.19.1.0",
-    "releasedAt":  "2026-12-29T21:04:54.7564970+02:00",
-    "notes":  "Big Update v1.19.1.0: Campaign Pacing \u0026 Economy Rebalance — tuned Easy for 5-10h and Impossible for 30-40h with balanced upgrade costs, smooth 10-stage ice durability, and estimated playtime on the difficulty selector."
+    "patchUrl":  "patch-1.20.0.0.zip",
+    "version":  "1.20.0.0",
+    "releasedAt":  "2026-12-29T21:15:56.6389226+02:00",
+    "notes":  "Major Update v1.20.0.0: Glacier Depths \u0026 Synergy — Secret Ice-Cave Vaults in all 10 biomes, Mop [RMB] 28-deg Frost-Ramp Builder, Stage 4/7/10 Biome Hazards \u0026 Magma Vents, Machine Rig Blueprint Copy-Paste, Co-op Thermal Synergy (1.5x-2.5x), and Live Run Timer + Boss Victory Run Summary Card!"
 }
