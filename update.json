@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.22.0.0.zip",
-    "version":  "1.22.0.0",
-    "releasedAt":  "2026-12-29T21:28:57.2073737+02:00",
-    "notes":  "Major Update v1.22.0.0: Galaxy Respec Token (5 ST), 6 Spiral Arm Constellation Bonuses, 3D Thermal Heat-Vision Pulse ([V]), Exclusive Path Weapon Visual Evolution, Custom Tunnel Waypoints \u0026 Fast-Travel, and Hardcore Run Modifiers!"
+    "patchUrl":  "patch-1.22.0.1.zip",
+    "version":  "1.22.0.1",
+    "releasedAt":  "2026-12-29T21:31:21.2777781+02:00",
+    "notes":  "Minor Update v1.22.0.1: One-time global save reset on update so all players start fresh on the rebalanced 5-10h / 30-40h economy, Spiral Galaxy Upgrade Tree, and exclusive path system (settings \u0026 keybinds preserved)."
 }
