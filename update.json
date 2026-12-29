@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.19.0.1.zip",
-    "version":  "1.19.0.1",
-    "releasedAt":  "2026-12-29T20:57:29.4644676+02:00",
-    "notes":  "Minor Update v1.19.0.1: Real 3D crouched character pose \u0026 tight low-tunnel collision (visible in F5 third-person and synced to co-op teammates), plus realistic 42-degree max ice-slope climbing limit."
+    "patchUrl":  "patch-1.19.0.2.zip",
+    "version":  "1.19.0.2",
+    "releasedAt":  "2026-12-29T21:01:07.4119887+02:00",
+    "notes":  "Minor Update v1.19.0.2: Moved all frozen fish directly into the 3D glacier ice across Stages 1-10 so every food can be carved, collected, and counted toward 100% completion."
 }
