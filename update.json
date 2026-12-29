@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.12.0.0.zip",
-    "version":  "1.12.0.0",
-    "releasedAt":  "2026-12-29T20:18:29.7269641+02:00",
-    "notes":  "MAJOR UPDATE v1.12.0.0: Extreme FPS Optimization (removed 7 heavy per-pixel PointLights, gated IBL reflections to High Graphics, budgeted 1-chunk-per-frame machine rebuilds, 12Hz HUD throttling) + Machine Network Overhaul (Resonance +180% Melt / +150% Cash bonuses, interactive [U] Untangle the Grid puzzle for 2.5x Machine Overclock, and Buried Cryo-Needle Scanner pinpointing hidden cores inside the glacier)."
+    "patchUrl":  "patch-1.13.0.0.zip",
+    "version":  "1.13.0.0",
+    "releasedAt":  "2026-12-29T20:24:13.1812402+02:00",
+    "notes":  "MAJOR UPDATE v1.13.0.0: Extended 10-step tutorial explaining Bio-Thermal Generators, Power Wires, Machine Network Resonance, [U] Untangle puzzles, and Buried Cryo-Needles; slashed starter machine costs by ~65-75% (Generator , Space Heater , Relay Pylon ); and completely removed Floods and Fishing."
 }
