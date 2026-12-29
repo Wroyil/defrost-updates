@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.17.0.0.zip",
-    "version":  "1.17.0.0",
-    "releasedAt":  "2026-12-29T20:46:09.9069737+02:00",
-    "notes":  "MAJOR UPDATE v1.17.0.0: Streamlined specialties down to 4 focused choices (Glacier Sprinter, Cryo Tycoon, Glacier Driller, Factory Engineer) permanently locked per player account on each server/save; removed the 3D Storage Shelf and shelf-capacity upgrades while keeping all food carry-capacity upgrades intact; and updated the tutorial to 9 clean steps."
+    "patchUrl":  "patch-1.18.0.0.zip",
+    "version":  "1.18.0.0",
+    "releasedAt":  "2026-12-29T20:50:58.7614122+02:00",
+    "notes":  "MAJOR UPDATE v1.18.0.0 (The Great Simplification): Streamlined to 15 iconic machines, removed 8,400+ legacy micro-nodes from the Upgrade Tree (20x faster!), strictly 2 currencies ($ Cash + ST), 1-key [F] Quick-Wire mode on Generators \u0026 Relays, streamlined 3-tab Cook\u0027s Table, and cleaned-up HUD controls."
 }
