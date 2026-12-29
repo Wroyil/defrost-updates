@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.18.0.0.zip",
-    "version":  "1.18.0.0",
-    "releasedAt":  "2026-12-29T20:50:58.7614122+02:00",
-    "notes":  "MAJOR UPDATE v1.18.0.0 (The Great Simplification): Streamlined to 15 iconic machines, removed 8,400+ legacy micro-nodes from the Upgrade Tree (20x faster!), strictly 2 currencies ($ Cash + ST), 1-key [F] Quick-Wire mode on Generators \u0026 Relays, streamlined 3-tab Cook\u0027s Table, and cleaned-up HUD controls."
+    "patchUrl":  "patch-1.19.0.0.zip",
+    "version":  "1.19.0.0",
+    "releasedAt":  "2026-12-29T20:53:09.2461969+02:00",
+    "notes":  "MAJOR UPDATE v1.19.0.0: Extended render distance across Short (120m), Medium (205m), and Far (340m) presets with clearer tunnel fog, and added real gravity physics for floating mid-air ice chunks that detach, tumble down, and shatter on the floor for bonus Cash!"
 }
