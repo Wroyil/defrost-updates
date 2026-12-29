@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.10.0.0.zip",
-    "version":  "1.10.0.0",
-    "releasedAt":  "2026-12-28T22:15:07.2007775+02:00",
-    "notes":  "MAJOR UPDATE v1.10.0.0: Added Cryo-Shredder Minigun (6-barrel spinning rotary gatling + molten tracers + 15 dedicated upgrade nodes) and Thermobaric Rocket Launcher (flying magma rockets + shockwave craters + cluster bomblets + 15 dedicated upgrade nodes), plus dedicated Upgrade Station categories."
+    "patchUrl":  "patch-1.11.0.0.zip",
+    "version":  "1.11.0.0",
+    "releasedAt":  "2026-12-29T20:02:51.4869585+02:00",
+    "notes":  "MAJOR UPDATE v1.11.0.0: Fixed duplicate co-op player joins (Online Room \u0026 LAN deduplication), moved Flamethrower ([9]), Minigun ([0]) and Rocket Launcher ([-]) to dedicated hotbar slots, significantly nerfed every item and upgrade across the game, and massively optimized FPS (opaque high-speed ice shader, glacier chunk distance culling, removed dynamic PointLight shader-recompile stutters, throttled heat cooling, and disabled heavy Planar Reflections \u0026 Bloom by default)."
 }
