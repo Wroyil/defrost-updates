@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.19.0.0.zip",
-    "version":  "1.19.0.0",
-    "releasedAt":  "2026-12-29T20:53:09.2461969+02:00",
-    "notes":  "MAJOR UPDATE v1.19.0.0: Extended render distance across Short (120m), Medium (205m), and Far (340m) presets with clearer tunnel fog, and added real gravity physics for floating mid-air ice chunks that detach, tumble down, and shatter on the floor for bonus Cash!"
+    "patchUrl":  "patch-1.19.0.1.zip",
+    "version":  "1.19.0.1",
+    "releasedAt":  "2026-12-29T20:57:29.4644676+02:00",
+    "notes":  "Minor Update v1.19.0.1: Real 3D crouched character pose \u0026 tight low-tunnel collision (visible in F5 third-person and synced to co-op teammates), plus realistic 42-degree max ice-slope climbing limit."
 }
