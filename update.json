@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.14.0.0.zip",
-    "version":  "1.14.0.0",
-    "releasedAt":  "2026-12-29T20:29:22.3727770+02:00",
-    "notes":  "MAJOR UPDATE v1.14.0.0: Streamlined arsenal to ONLY the 7 core items ([1] Knife/Hairdryer, [2] Mop, [7] Playing Card, [8] Tarot Card, [9] Flamethrower, [0] Minigun, [-] Rocket Launcher) and expanded the Thermobaric Rocket Launcher with 10 new Apex upgrade nodes (25 total up to OMEGA SUNBREAKER LAUNCHER), making it the strongest weapon in the game!"
+    "patchUrl":  "patch-1.15.0.0.zip",
+    "version":  "1.15.0.0",
+    "releasedAt":  "2026-12-29T20:35:04.0445012+02:00",
+    "notes":  "MAJOR UPDATE v1.15.0.0: Clean sequential [1]-[7] hotbar order ([1] Knife/Hairdryer, [2] Mop, [3] Flamethrower, [4] Minigun, [5] Rocket Launcher, [6] Playing Card, [7] Tarot Card), fixed [L] machine selling to work reliably on aimed or nearby machines, clearer 10-step tutorial with exact wiring steps, and extra GPU/CPU optimization (1 PointLight total, tighter chunk culling, 6Hz puddle sync)."
 }
