@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.11.0.0.zip",
-    "version":  "1.11.0.0",
-    "releasedAt":  "2026-12-29T20:02:51.4869585+02:00",
-    "notes":  "MAJOR UPDATE v1.11.0.0: Fixed duplicate co-op player joins (Online Room \u0026 LAN deduplication), moved Flamethrower ([9]), Minigun ([0]) and Rocket Launcher ([-]) to dedicated hotbar slots, significantly nerfed every item and upgrade across the game, and massively optimized FPS (opaque high-speed ice shader, glacier chunk distance culling, removed dynamic PointLight shader-recompile stutters, throttled heat cooling, and disabled heavy Planar Reflections \u0026 Bloom by default)."
+    "patchUrl":  "patch-1.11.0.1.zip",
+    "version":  "1.11.0.1",
+    "releasedAt":  "2026-12-29T20:07:03.9008047+02:00",
+    "notes":  "MINOR HOTFIX v1.11.0.1: Eliminated Rocket Launcher \u0026 Cluster Bomblet game freezes via budgeted 1-chunk-per-frame glacier rebuilds (flushDirtyChunksBudgeted), shared zero-allocation rocket \u0026 shockwave geometry/materials (fixing GPU memory leaks), and capped active rockets/shockwaves/cluster audio."
 }
