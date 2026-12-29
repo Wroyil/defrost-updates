@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.22.0.3.zip",
-    "version":  "1.22.0.3",
-    "releasedAt":  "2026-12-29T21:47:58.8857186+02:00",
-    "notes":  "Minor Update v1.22.0.3: Machine Blueprints now unlock directly after Industrial String Mop, and all Upgrade Station connection lines curve smoothly along the Spiral Galaxy!"
+    "patchUrl":  "patch-1.22.0.4.zip",
+    "version":  "1.22.0.4",
+    "releasedAt":  "2026-12-29T21:51:40.1233175+02:00",
+    "notes":  "Minor Update v1.22.0.4: Fixed glacier chunk-seam visual holes, switched to smooth sculpted ice normals, and brightened carved tunnel lighting."
 }
