@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.11.0.2.zip",
-    "version":  "1.11.0.2",
-    "releasedAt":  "2026-12-29T20:11:40.5013647+02:00",
-    "notes":  "MINOR UPDATE v1.11.0.2: You can now see the exact 3D tool, weapon, or card your Multiplayer friends are holding in real time (Butter Knife, Hairdryer, Mop, Grid Conduit, Ice Pick, Salvage Claw, Fishing Rod, Playing/Tarot Cards, Flamethrower, spinning 6-barrel Minigun, and Thermobaric Rocket Launcher)."
+    "patchUrl":  "patch-1.12.0.0.zip",
+    "version":  "1.12.0.0",
+    "releasedAt":  "2026-12-29T20:18:29.7269641+02:00",
+    "notes":  "MAJOR UPDATE v1.12.0.0: Extreme FPS Optimization (removed 7 heavy per-pixel PointLights, gated IBL reflections to High Graphics, budgeted 1-chunk-per-frame machine rebuilds, 12Hz HUD throttling) + Machine Network Overhaul (Resonance +180% Melt / +150% Cash bonuses, interactive [U] Untangle the Grid puzzle for 2.5x Machine Overclock, and Buried Cryo-Needle Scanner pinpointing hidden cores inside the glacier)."
 }
