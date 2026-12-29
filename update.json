@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.16.0.0.zip",
-    "version":  "1.16.0.0",
-    "releasedAt":  "2026-12-29T20:40:09.1984760+02:00",
-    "notes":  "MAJOR UPDATE v1.16.0.0: Completely fixed ESC mouse glitch when exiting the Upgrade Station (explicit #game-canvas pointer lock + 65ms post-Escape deferral + warp-delta filter), massively sped up the Upgrade Tree (pauses 3D rendering while open, 1.0 DPR, zero shadowBlur, 30Hz hover), and removed Companion Pets completely."
+    "patchUrl":  "patch-1.17.0.0.zip",
+    "version":  "1.17.0.0",
+    "releasedAt":  "2026-12-29T20:46:09.9069737+02:00",
+    "notes":  "MAJOR UPDATE v1.17.0.0: Streamlined specialties down to 4 focused choices (Glacier Sprinter, Cryo Tycoon, Glacier Driller, Factory Engineer) permanently locked per player account on each server/save; removed the 3D Storage Shelf and shelf-capacity upgrades while keeping all food carry-capacity upgrades intact; and updated the tutorial to 9 clean steps."
 }
