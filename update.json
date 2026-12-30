@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.150.zip",
-    "version":  "0.150",
-    "releasedAt":  "2026-12-30T13:52:41.8750356+02:00",
-    "notes":  "Grid Mastery \u0026 Engine Turbo: Dynamic Range Rings, Smart Auto-Wire, Depth Milestones, Zero-GC Mesher, Batched Wires \u0026 Spatial Food Hash"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.151.zip",
+    "version":  "0.151",
+    "releasedAt":  "2026-12-30T13:55:38.8720443+02:00",
+    "notes":  "Upgrade Station exit moved to [E] to completely prevent the mouse glitch"
 }
