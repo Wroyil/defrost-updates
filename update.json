@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.22.0.6.zip",
-    "version":  "1.22.0.6",
-    "releasedAt":  "2026-12-29T22:05:16.4820840+02:00",
-    "notes":  "Minor Update v1.22.0.6: Fixed machine selling ([L] or [X]) failing when standing next to a machine, widened sell range, and fixed 75% refund scaling."
+    "patchUrl":  "patch-1.22.1.0.zip",
+    "version":  "1.22.1.0",
+    "releasedAt":  "2026-12-30T13:10:19.6785883+02:00",
+    "notes":  "Big Update v1.22.1.0: Further nerfed Bazooka/Rocket Launcher, massively buffed Machine Grids (2.45x melt DPS, wider radius, +18%/+15% resonance), and fixed glacier floor Z-fighting, pinched cracks, and harsh ice texture lines."
 }
