@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "patch-1.22.1.0.zip",
-    "version":  "1.22.1.0",
-    "releasedAt":  "2026-12-30T13:10:19.6785883+02:00",
-    "notes":  "Big Update v1.22.1.0: Further nerfed Bazooka/Rocket Launcher, massively buffed Machine Grids (2.45x melt DPS, wider radius, +18%/+15% resonance), and fixed glacier floor Z-fighting, pinched cracks, and harsh ice texture lines."
+    "patchUrl":  "patch-1.22.1.1.zip",
+    "version":  "1.22.1.1",
+    "releasedAt":  "2026-12-30T13:15:43.5543533+02:00",
+    "notes":  "Minor Update v1.22.1.1: Unlimited save file size, 100% lossless carved ice saving, full restoration of Flamethrower/Minigun/Bazooka, machines, wires, and generator fuel on save load."
 }
