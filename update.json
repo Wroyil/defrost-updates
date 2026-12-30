@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.22.1.2.zip",
-    "version":  "1.22.1.2",
-    "releasedAt":  "2026-12-30T13:21:03.9694518+02:00",
-    "notes":  "Minor Update v1.22.1.2: Clean auto-updater (removes stale old bundles before patching) and removed the one-time save wipe so saves are always preserved."
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.22.1.3.zip",
+    "version":  "1.22.1.3",
+    "releasedAt":  "2026-12-30T13:25:13.7446193+02:00",
+    "notes":  "Minor Update v1.22.1.3: Restored all 10 Cook\u0027s Table tabs (Food Fusion, Themes \u0026 Skins, Cryo-Gems, Realms, Beacons \u0026 Boss, Badges, Prestige, and Specialty)."
 }
