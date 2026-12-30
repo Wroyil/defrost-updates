@@ -1,6 +1,7 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.151.zip",
-    "version":  "0.151",
-    "releasedAt":  "2026-12-30T13:55:38.8720443+02:00",
-    "notes":  "Upgrade Station exit moved to [E] to completely prevent the mouse glitch"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.152.zip",
+    "displayVersion":  "0.152",
+    "version":  "2.152.0.0",
+    "releasedAt":  "2026-12-30T13:59:00.9916539+02:00",
+    "notes":  "Auto-updater compatibility bridge + Upgrade Station exit on [E] + 0.150 Grid Mastery \u0026 Engine Turbo"
 }
