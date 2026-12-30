@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.149.zip",
-    "version":  "0.149",
-    "releasedAt":  "2026-12-30T13:35:56.0180477+02:00",
-    "notes":  "Update v0.149: Switched to sequential 0.X versioning (0.1 through 0.149 across all 149 updates!)."
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.150.zip",
+    "version":  "0.150",
+    "releasedAt":  "2026-12-30T13:52:41.8750356+02:00",
+    "notes":  "Grid Mastery \u0026 Engine Turbo: Dynamic Range Rings, Smart Auto-Wire, Depth Milestones, Zero-GC Mesher, Batched Wires \u0026 Spatial Food Hash"
 }
