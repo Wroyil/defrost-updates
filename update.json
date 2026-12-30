@@ -1,7 +1,7 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.152.zip",
-    "displayVersion":  "0.152",
-    "version":  "2.152.0.0",
-    "releasedAt":  "2026-12-30T13:59:00.9916539+02:00",
-    "notes":  "Auto-updater compatibility bridge + Upgrade Station exit on [E] + 0.150 Grid Mastery \u0026 Engine Turbo"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.153.zip",
+    "displayVersion":  "0.153",
+    "version":  "2.153.0.0",
+    "releasedAt":  "2026-12-30T14:15:51.7025021+02:00",
+    "notes":  "Removed puddles \u0026 Industrial Mop completely + Lv 1 parent upgrade unlocks"
 }
