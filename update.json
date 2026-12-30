@@ -1,6 +1,6 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-1.23.0.0.zip",
-    "version":  "1.23.0.0",
-    "releasedAt":  "2026-12-30T13:31:39.1184180+02:00",
-    "notes":  "Major Update v1.23.0.0: Industrial Overdrive — 3D Holographic Power Overlay ([O]), Tunnel Base Structures, Stage 3/6/9 Biome Mini-Bosses, Weapon Active Reload ([R]), Save Export/Import (.dtfsave), Dynamic 4-Layer Soundtrack, global digging nerf \u0026 massive Machine Grid buff!"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.149.zip",
+    "version":  "0.149",
+    "releasedAt":  "2026-12-30T13:35:56.0180477+02:00",
+    "notes":  "Update v0.149: Switched to sequential 0.X versioning (0.1 through 0.149 across all 149 updates!)."
 }
