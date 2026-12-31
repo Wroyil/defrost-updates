@@ -1,7 +1,7 @@
 {
-    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.153.zip",
-    "displayVersion":  "0.153",
-    "version":  "2.153.0.0",
-    "releasedAt":  "2026-12-30T14:15:51.7025021+02:00",
-    "notes":  "Removed puddles \u0026 Industrial Mop completely + Lv 1 parent upgrade unlocks"
+    "patchUrl":  "https://raw.githubusercontent.com/Wroyil/defrost-updates/main/patch-0.154.zip",
+    "displayVersion":  "0.154",
+    "version":  "2.154.0.0",
+    "releasedAt":  "2026-12-31T16:11:08.7597767+02:00",
+    "notes":  "Blood Language Engine Core Integration (v0.0.28 WebAssembly)"
 }
